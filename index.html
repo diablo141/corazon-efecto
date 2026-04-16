@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Heart Neon Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg viewBox="0 0 400 300" class="heart">
+
+  <!-- Gradiente animado -->
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff00cc">
+        <animate attributeName="stop-color"
+          values="#ff00cc; #9933ff; #ffffff; #ff00cc"
+          dur="4s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#ff66ff">
+        <animate attributeName="stop-color"
+          values="#ff66ff; #cc66ff; #ffffff; #ff66ff"
+          dur="4s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Corazón -->
+  <path id="heartPath"
+    d="M200 260
+       C 200 260, 40 150, 40 90
+       C 40 40, 90 30, 130 60
+       C 160 85, 200 120, 200 120
+       C 200 120, 240 85, 270 60
+       C 310 30, 360 40, 360 90
+       C 360 150, 200 260, 200 260" />
+
+  <!-- Punto cometa -->
+  <circle r="5" fill="white" id="comet" />
+
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>

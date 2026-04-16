@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* tamaño */
+.heart {
+  width: 350px;
+}
+
+/* corazón */
+#heartPath {
+  fill: none;
+  stroke: url(#grad);
+  stroke-width: 5;
+  stroke-linecap: round;
+
+  filter: drop-shadow(0 0 5px #ff00cc)
+          drop-shadow(0 0 10px #ff00cc)
+          drop-shadow(0 0 20px #cc66ff);
+
+  stroke-dasharray: 1200;
+  stroke-dashoffset: 1200;
+  animation: draw 3s ease forwards;
+}
+
+/* dibuja primero */
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* cometa glow */
+#comet {
+  filter: drop-shadow(0 0 6px white)
+          drop-shadow(0 0 12px #ff66ff)
+          drop-shadow(0 0 20px #cc66ff);
+}
